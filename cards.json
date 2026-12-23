@@ -1,0 +1,3199 @@
+{
+  "schema": 1,
+  "version": 2026122301,
+  "reviewed": "2026-12-23",
+  "changes": [
+    "收錄六張卡的台灣消費權益，含已公告的跨年異動。",
+    "2027 年國泰全聯改列全支付，台新 Chill 刷依當季名單。"
+  ],
+  "merchants": [
+    {
+      "name": "7-ELEVEN",
+      "aliases": [
+        "7eleven",
+        "711",
+        "711",
+        "小七",
+        "統一超商",
+        "7eleven"
+      ],
+      "kind": "便利"
+    },
+    {
+      "name": "全家",
+      "aliases": [
+        "全家",
+        "全家便利商店",
+        "familymart"
+      ],
+      "kind": "便利"
+    },
+    {
+      "name": "全聯",
+      "aliases": [
+        "全聯",
+        "全聯福利中心",
+        "pxmart"
+      ],
+      "kind": "超市"
+    },
+    {
+      "name": "大全聯",
+      "aliases": [
+        "大全聯"
+      ],
+      "kind": "超市"
+    },
+    {
+      "name": "餐飲",
+      "aliases": [
+        "餐飲",
+        "餐廳",
+        "咖啡店",
+        "早餐店",
+        "飲料店"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "星巴克",
+      "aliases": [
+        "星巴克",
+        "starbucks"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "路易莎",
+      "aliases": [
+        "路易莎",
+        "louisa"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "麥當勞",
+      "aliases": [
+        "麥當勞",
+        "mcdonalds"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "肯德基",
+      "aliases": [
+        "肯德基",
+        "kfc"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "摩斯漢堡",
+      "aliases": [
+        "摩斯漢堡",
+        "mos"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "壽司郎",
+      "aliases": [
+        "壽司郎"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "藏壽司",
+      "aliases": [
+        "藏壽司"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "王品",
+      "aliases": [
+        "王品"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "鼎泰豐",
+      "aliases": [
+        "鼎泰豐"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "八方雲集",
+      "aliases": [
+        "八方雲集"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "迷客夏",
+      "aliases": [
+        "迷客夏"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "可不可",
+      "aliases": [
+        "可不可"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "一沐日",
+      "aliases": [
+        "一沐日"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "50嵐",
+      "aliases": [
+        "50嵐",
+        "五十嵐"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "海底撈",
+      "aliases": [
+        "海底撈"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "萬客什鍋",
+      "aliases": [
+        "萬客什鍋"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "屋馬燒肉",
+      "aliases": [
+        "屋馬燒肉"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "茶六燒肉堂",
+      "aliases": [
+        "茶六燒肉堂"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "雞湯大叔",
+      "aliases": [
+        "雞湯大叔"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "貳樓",
+      "aliases": [
+        "貳樓",
+        "secondfloor"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "得正",
+      "aliases": [
+        "得正"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "五桐號",
+      "aliases": [
+        "五桐號"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "龜記",
+      "aliases": [
+        "龜記"
+      ],
+      "kind": "餐"
+    },
+    {
+      "name": "UberEats",
+      "aliases": [
+        "ubereats",
+        "優食"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "foodpanda",
+      "aliases": [
+        "foodpanda",
+        "熊貓"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "康是美",
+      "aliases": [
+        "康是美",
+        "cosmed"
+      ],
+      "kind": "運"
+    },
+    {
+      "name": "屈臣氏",
+      "aliases": [
+        "屈臣氏",
+        "watsons"
+      ],
+      "kind": "運"
+    },
+    {
+      "name": "寶雅",
+      "aliases": [
+        "寶雅",
+        "poya"
+      ],
+      "kind": "運"
+    },
+    {
+      "name": "杏一",
+      "aliases": [
+        "杏一"
+      ],
+      "kind": "運"
+    },
+    {
+      "name": "大樹藥局",
+      "aliases": [
+        "大樹藥局"
+      ],
+      "kind": "運"
+    },
+    {
+      "name": "丁丁藥局",
+      "aliases": [
+        "丁丁藥局"
+      ],
+      "kind": "運"
+    },
+    {
+      "name": "佑全",
+      "aliases": [
+        "佑全"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "唐吉訶德",
+      "aliases": [
+        "唐吉訶德",
+        "donki"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "台鐵",
+      "aliases": [
+        "台鐵",
+        "台灣鐵路"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "LINEGO",
+      "aliases": [
+        "linego"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "Bolt",
+      "aliases": [
+        "bolt"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "全國加油",
+      "aliases": [
+        "全國加油"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "中油直營",
+      "aliases": [
+        "中油直營",
+        "中油",
+        "cpc"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "LOPIA",
+      "aliases": [
+        "lopia"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "萬家福",
+      "aliases": [
+        "萬家福",
+        "樂家康"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "EVOASIS",
+      "aliases": [
+        "evoasis"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "EVALUE",
+      "aliases": [
+        "evalue"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "高鐵",
+      "aliases": [
+        "高鐵",
+        "台灣高鐵",
+        "thsr"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "台灣大車隊",
+      "aliases": [
+        "台灣大車隊",
+        "55688"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "Uber",
+      "aliases": [
+        "uber",
+        "優步"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "Yoxi",
+      "aliases": [
+        "yoxi"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "新光三越",
+      "aliases": [
+        "新光三越"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "遠東百貨",
+      "aliases": [
+        "遠東百貨",
+        "遠百"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "遠東SOGO",
+      "aliases": [
+        "遠東sogo",
+        "sogo"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "微風廣場",
+      "aliases": [
+        "微風廣場"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "台北101",
+      "aliases": [
+        "台北101"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "京站",
+      "aliases": [
+        "京站"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "誠品生活",
+      "aliases": [
+        "誠品生活"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "漢神巨蛋",
+      "aliases": [
+        "漢神巨蛋"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "華泰名品城",
+      "aliases": [
+        "華泰名品城"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "IKEA",
+      "aliases": [
+        "ikea",
+        "宜家家居"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "UNIQLO",
+      "aliases": [
+        "uniqlo"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "GU",
+      "aliases": [
+        "gu"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "NET",
+      "aliases": [
+        "net"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "ZARA",
+      "aliases": [
+        "zara"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "特力屋",
+      "aliases": [
+        "特力屋"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "HOLA",
+      "aliases": [
+        "hola"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "宜得利",
+      "aliases": [
+        "宜得利",
+        "nitori"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "夢時代",
+      "aliases": [
+        "夢時代"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "三創生活",
+      "aliases": [
+        "三創生活"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "中友百貨",
+      "aliases": [
+        "中友百貨"
+      ],
+      "kind": ""
+    },
+    {
+      "name": "蝦皮",
+      "aliases": [
+        "蝦皮",
+        "shopee",
+        "蝦皮購物"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "momo",
+      "aliases": [
+        "momo",
+        "momo購物網"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "PChome",
+      "aliases": [
+        "pchome",
+        "pchome24h"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "酷澎",
+      "aliases": [
+        "酷澎",
+        "coupang"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "淘寶",
+      "aliases": [
+        "淘寶",
+        "taobao"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "Netflix",
+      "aliases": [
+        "netflix"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "Disney+",
+      "aliases": [
+        "disney+",
+        "disneyplus"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "ChatGPT",
+      "aliases": [
+        "chatgpt",
+        "openai"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "Canva",
+      "aliases": [
+        "canva"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "Claude",
+      "aliases": [
+        "claude"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "Spotify",
+      "aliases": [
+        "spotify"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "YouTubePremium",
+      "aliases": [
+        "youtubepremium"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "AppStore",
+      "aliases": [
+        "appstore",
+        "蘋果媒體服務"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "GooglePlay",
+      "aliases": [
+        "googleplay"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "Cursor",
+      "aliases": [
+        "cursor"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "博客來",
+      "aliases": [
+        "博客來"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "Amazon",
+      "aliases": [
+        "amazon"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "iHerb",
+      "aliases": [
+        "iherb"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "SHEIN",
+      "aliases": [
+        "shein"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "Notion",
+      "aliases": [
+        "notion"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "Perplexity",
+      "aliases": [
+        "perplexity"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "Hahow",
+      "aliases": [
+        "hahow"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "Steam",
+      "aliases": [
+        "steam"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "Nintendo",
+      "aliases": [
+        "nintendo"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "PlayStation",
+      "aliases": [
+        "playstation"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "華航",
+      "aliases": [
+        "華航",
+        "中華航空"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "長榮航空",
+      "aliases": [
+        "長榮航空",
+        "長榮"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "星宇航空",
+      "aliases": [
+        "星宇航空",
+        "星宇"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "台灣虎航",
+      "aliases": [
+        "台灣虎航"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "國泰航空",
+      "aliases": [
+        "國泰航空"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "雄獅旅遊",
+      "aliases": [
+        "雄獅旅遊"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "可樂旅遊",
+      "aliases": [
+        "可樂旅遊"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "東南旅遊",
+      "aliases": [
+        "東南旅遊"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "易遊網",
+      "aliases": [
+        "易遊網",
+        "eztravel"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "KKday",
+      "aliases": [
+        "kkday"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "Klook",
+      "aliases": [
+        "klook"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "Agoda",
+      "aliases": [
+        "agoda"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "Booking.com",
+      "aliases": [
+        "bookingcom",
+        "booking"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "Airbnb",
+      "aliases": [
+        "airbnb"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "Trip.com",
+      "aliases": [
+        "tripcom"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "拓元",
+      "aliases": [
+        "拓元",
+        "tixcraft"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "KKTIX",
+      "aliases": [
+        "kktix"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "年代售票",
+      "aliases": [
+        "年代售票"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "寬宏售票",
+      "aliases": [
+        "寬宏售票"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "OPENTIX",
+      "aliases": [
+        "opentix",
+        "兩廳院"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "FunNow",
+      "aliases": [
+        "funnow"
+      ],
+      "kind": "網"
+    },
+    {
+      "name": "WorldGym",
+      "aliases": [
+        "worldgym",
+        "世界健身"
+      ],
+      "kind": "運"
+    },
+    {
+      "name": "健身工廠",
+      "aliases": [
+        "健身工廠"
+      ],
+      "kind": "運"
+    },
+    {
+      "name": "AnytimeFitness",
+      "aliases": [
+        "anytimefitness"
+      ],
+      "kind": "運"
+    },
+    {
+      "name": "超核心",
+      "aliases": [
+        "超核心"
+      ],
+      "kind": "運"
+    },
+    {
+      "name": "一般消費",
+      "aliases": [
+        "一般消費",
+        "其他"
+      ],
+      "kind": ""
+    }
+  ],
+  "cards": [
+    {
+      "id": "cube",
+      "name": "國泰 CUBE",
+      "levels": [
+        "Level 1",
+        "Level 2",
+        "Level 3"
+      ],
+      "plans": [
+        "樂饗購",
+        "玩數位",
+        "趣旅行",
+        "集精選",
+        "全支付",
+        "固定回饋",
+        "其他"
+      ],
+      "sources": [
+        "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list?cub_prerender=true",
+        "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube?cub_prerender=true"
+      ],
+      "offers": [
+        {
+          "from": "2026-12-23",
+          "to": "2026-12-31",
+          "rates": [
+            2
+          ],
+          "plan": "集精選",
+          "method": "直接刷卡",
+          "note": "依等級及指定品項，餐飲限銀行認列。",
+          "shops": [
+            "7-ELEVEN",
+            "全家",
+            "全聯",
+            "中油直營",
+            "LOPIA",
+            "萬家福",
+            "EVOASIS",
+            "EVALUE",
+            "IKEA"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2026-12-31",
+          "rates": [
+            2
+          ],
+          "plan": "全支付",
+          "method": "全支付綁卡",
+          "note": "依等級及指定品項，餐飲限銀行認列。",
+          "shops": [
+            "大全聯"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2026-12-31",
+          "rates": [
+            2,
+            3,
+            3.3
+          ],
+          "plan": "樂饗購",
+          "method": "直接刷卡",
+          "note": "依等級及指定品項，餐飲限銀行認列。",
+          "shops": [
+            "餐飲",
+            "星巴克",
+            "路易莎",
+            "麥當勞",
+            "肯德基",
+            "摩斯漢堡",
+            "壽司郎",
+            "藏壽司",
+            "王品",
+            "鼎泰豐",
+            "八方雲集",
+            "迷客夏",
+            "可不可",
+            "一沐日",
+            "50嵐",
+            "海底撈",
+            "萬客什鍋",
+            "屋馬燒肉",
+            "茶六燒肉堂",
+            "雞湯大叔",
+            "貳樓",
+            "得正",
+            "五桐號",
+            "龜記",
+            "康是美",
+            "屈臣氏",
+            "新光三越",
+            "遠東百貨",
+            "遠東SOGO",
+            "微風廣場",
+            "台北101",
+            "京站",
+            "誠品生活",
+            "漢神巨蛋",
+            "華泰名品城"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2026-12-31",
+          "rates": [
+            1.2
+          ],
+          "plan": "固定回饋",
+          "method": "直接刷卡",
+          "note": "僅限已啟用固定回饋，切換有期間限制。",
+          "shops": [
+            "餐飲",
+            "星巴克",
+            "路易莎",
+            "麥當勞",
+            "肯德基",
+            "摩斯漢堡",
+            "壽司郎",
+            "藏壽司",
+            "王品",
+            "鼎泰豐",
+            "八方雲集",
+            "迷客夏",
+            "可不可",
+            "一沐日",
+            "50嵐",
+            "海底撈",
+            "萬客什鍋",
+            "屋馬燒肉",
+            "茶六燒肉堂",
+            "雞湯大叔",
+            "貳樓",
+            "得正",
+            "五桐號",
+            "龜記",
+            "康是美",
+            "屈臣氏",
+            "寶雅",
+            "杏一",
+            "大樹藥局",
+            "丁丁藥局",
+            "佑全",
+            "唐吉訶德",
+            "台鐵",
+            "LINEGO",
+            "Bolt",
+            "全國加油",
+            "中油直營",
+            "LOPIA",
+            "萬家福",
+            "EVOASIS",
+            "EVALUE",
+            "高鐵",
+            "台灣大車隊",
+            "Uber",
+            "Yoxi",
+            "新光三越",
+            "遠東百貨",
+            "遠東SOGO",
+            "微風廣場",
+            "台北101",
+            "京站",
+            "誠品生活",
+            "漢神巨蛋",
+            "華泰名品城",
+            "IKEA",
+            "UNIQLO",
+            "GU",
+            "NET",
+            "ZARA",
+            "特力屋",
+            "HOLA",
+            "宜得利",
+            "夢時代",
+            "三創生活",
+            "中友百貨",
+            "WorldGym",
+            "健身工廠",
+            "AnytimeFitness",
+            "超核心",
+            "一般消費"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2026-12-31",
+          "rates": [
+            2,
+            3,
+            3.3
+          ],
+          "plan": "樂饗購",
+          "method": "官網直刷",
+          "note": "依等級及指定品項，餐飲限銀行認列。",
+          "shops": [
+            "UberEats",
+            "foodpanda"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2026-12-31",
+          "rates": [
+            1.2
+          ],
+          "plan": "固定回饋",
+          "method": "官網直刷",
+          "note": "僅限已啟用固定回饋，切換有期間限制。",
+          "shops": [
+            "UberEats",
+            "foodpanda",
+            "蝦皮",
+            "momo",
+            "PChome",
+            "酷澎",
+            "淘寶",
+            "Netflix",
+            "Disney+",
+            "ChatGPT",
+            "Canva",
+            "Claude",
+            "Spotify",
+            "YouTubePremium",
+            "AppStore",
+            "GooglePlay",
+            "Cursor",
+            "博客來",
+            "Amazon",
+            "iHerb",
+            "SHEIN",
+            "Notion",
+            "Perplexity",
+            "Hahow",
+            "Steam",
+            "Nintendo",
+            "PlayStation",
+            "華航",
+            "長榮航空",
+            "星宇航空",
+            "台灣虎航",
+            "國泰航空",
+            "雄獅旅遊",
+            "可樂旅遊",
+            "東南旅遊",
+            "易遊網",
+            "KKday",
+            "Klook",
+            "Agoda",
+            "Booking.com",
+            "Airbnb",
+            "Trip.com",
+            "拓元",
+            "KKTIX",
+            "年代售票",
+            "寬宏售票",
+            "OPENTIX",
+            "FunNow"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2026-12-31",
+          "rates": [
+            0.3
+          ],
+          "plan": "",
+          "method": "直接刷卡",
+          "note": "一般消費",
+          "shops": [
+            "寶雅",
+            "杏一",
+            "大樹藥局",
+            "丁丁藥局",
+            "佑全",
+            "唐吉訶德",
+            "台鐵",
+            "LINEGO",
+            "Bolt",
+            "全國加油",
+            "UNIQLO",
+            "GU",
+            "NET",
+            "ZARA",
+            "特力屋",
+            "HOLA",
+            "宜得利",
+            "夢時代",
+            "三創生活",
+            "中友百貨",
+            "WorldGym",
+            "健身工廠",
+            "AnytimeFitness",
+            "超核心",
+            "一般消費"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2026-12-31",
+          "rates": [
+            2,
+            3,
+            3.3
+          ],
+          "plan": "趣旅行",
+          "method": "直接刷卡",
+          "note": "依等級及指定品項，餐飲限銀行認列。",
+          "shops": [
+            "高鐵",
+            "台灣大車隊",
+            "Uber",
+            "Yoxi"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2026-12-31",
+          "rates": [
+            2,
+            3,
+            3.3
+          ],
+          "plan": "玩數位",
+          "method": "官網直刷",
+          "note": "依等級及指定品項，餐飲限銀行認列。",
+          "shops": [
+            "蝦皮",
+            "momo",
+            "PChome",
+            "酷澎",
+            "淘寶",
+            "Netflix",
+            "Disney+",
+            "ChatGPT",
+            "Canva",
+            "Claude",
+            "Spotify",
+            "YouTubePremium",
+            "AppStore",
+            "GooglePlay",
+            "Cursor",
+            "Notion",
+            "Perplexity"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2026-12-31",
+          "rates": [
+            0.3
+          ],
+          "plan": "",
+          "method": "官網直刷",
+          "note": "一般消費",
+          "shops": [
+            "博客來",
+            "Amazon",
+            "iHerb",
+            "SHEIN",
+            "Hahow",
+            "Steam",
+            "Nintendo",
+            "PlayStation",
+            "拓元",
+            "KKTIX",
+            "年代售票",
+            "寬宏售票",
+            "OPENTIX",
+            "FunNow"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2026-12-31",
+          "rates": [
+            2,
+            3,
+            3.3
+          ],
+          "plan": "趣旅行",
+          "method": "官網直刷",
+          "note": "依等級及指定品項，餐飲限銀行認列。",
+          "shops": [
+            "華航",
+            "長榮航空",
+            "星宇航空",
+            "台灣虎航",
+            "國泰航空",
+            "雄獅旅遊",
+            "可樂旅遊",
+            "東南旅遊",
+            "易遊網",
+            "KKday",
+            "Klook",
+            "Agoda",
+            "Booking.com",
+            "Airbnb",
+            "Trip.com"
+          ]
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-06-30",
+          "rates": [
+            2
+          ],
+          "plan": "集精選",
+          "method": "直接刷卡",
+          "note": "依等級及指定品項，餐飲限銀行認列。",
+          "shops": [
+            "全家",
+            "中油直營",
+            "LOPIA",
+            "EVOASIS",
+            "EVALUE"
+          ]
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-06-30",
+          "rates": [
+            2
+          ],
+          "plan": "全支付",
+          "method": "全支付綁卡",
+          "note": "依等級及指定品項，餐飲限銀行認列。",
+          "shops": [
+            "全聯",
+            "大全聯"
+          ]
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-06-30",
+          "rates": [
+            2,
+            3,
+            3.3
+          ],
+          "plan": "樂饗購",
+          "method": "直接刷卡",
+          "note": "依等級及指定品項，餐飲限銀行認列。",
+          "shops": [
+            "餐飲",
+            "星巴克",
+            "路易莎",
+            "麥當勞",
+            "肯德基",
+            "摩斯漢堡",
+            "壽司郎",
+            "藏壽司",
+            "王品",
+            "鼎泰豐",
+            "八方雲集",
+            "迷客夏",
+            "可不可",
+            "一沐日",
+            "50嵐",
+            "海底撈",
+            "萬客什鍋",
+            "屋馬燒肉",
+            "茶六燒肉堂",
+            "雞湯大叔",
+            "貳樓",
+            "得正",
+            "五桐號",
+            "龜記",
+            "康是美",
+            "屈臣氏",
+            "新光三越",
+            "遠東百貨",
+            "遠東SOGO",
+            "微風廣場",
+            "台北101",
+            "京站",
+            "誠品生活",
+            "漢神巨蛋",
+            "華泰名品城"
+          ]
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-06-30",
+          "rates": [
+            1.2
+          ],
+          "plan": "固定回饋",
+          "method": "直接刷卡",
+          "note": "僅限已啟用固定回饋，切換有期間限制。",
+          "shops": [
+            "餐飲",
+            "星巴克",
+            "路易莎",
+            "麥當勞",
+            "肯德基",
+            "摩斯漢堡",
+            "壽司郎",
+            "藏壽司",
+            "王品",
+            "鼎泰豐",
+            "八方雲集",
+            "迷客夏",
+            "可不可",
+            "一沐日",
+            "50嵐",
+            "海底撈",
+            "萬客什鍋",
+            "屋馬燒肉",
+            "茶六燒肉堂",
+            "雞湯大叔",
+            "貳樓",
+            "得正",
+            "五桐號",
+            "龜記",
+            "康是美",
+            "屈臣氏",
+            "寶雅",
+            "杏一",
+            "大樹藥局",
+            "丁丁藥局",
+            "佑全",
+            "唐吉訶德",
+            "台鐵",
+            "LINEGO",
+            "Bolt",
+            "全國加油",
+            "中油直營",
+            "LOPIA",
+            "萬家福",
+            "EVOASIS",
+            "EVALUE",
+            "高鐵",
+            "台灣大車隊",
+            "Uber",
+            "Yoxi",
+            "新光三越",
+            "遠東百貨",
+            "遠東SOGO",
+            "微風廣場",
+            "台北101",
+            "京站",
+            "誠品生活",
+            "漢神巨蛋",
+            "華泰名品城",
+            "IKEA",
+            "UNIQLO",
+            "GU",
+            "NET",
+            "ZARA",
+            "特力屋",
+            "HOLA",
+            "宜得利",
+            "夢時代",
+            "三創生活",
+            "中友百貨",
+            "WorldGym",
+            "健身工廠",
+            "AnytimeFitness",
+            "超核心",
+            "一般消費"
+          ]
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-06-30",
+          "rates": [
+            2,
+            3,
+            3.3
+          ],
+          "plan": "樂饗購",
+          "method": "官網直刷",
+          "note": "依等級及指定品項，餐飲限銀行認列。",
+          "shops": [
+            "UberEats",
+            "foodpanda"
+          ]
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-06-30",
+          "rates": [
+            1.2
+          ],
+          "plan": "固定回饋",
+          "method": "官網直刷",
+          "note": "僅限已啟用固定回饋，切換有期間限制。",
+          "shops": [
+            "UberEats",
+            "foodpanda",
+            "蝦皮",
+            "momo",
+            "PChome",
+            "酷澎",
+            "淘寶",
+            "Netflix",
+            "Disney+",
+            "ChatGPT",
+            "Canva",
+            "Claude",
+            "Spotify",
+            "YouTubePremium",
+            "AppStore",
+            "GooglePlay",
+            "Cursor",
+            "博客來",
+            "Amazon",
+            "iHerb",
+            "SHEIN",
+            "Notion",
+            "Perplexity",
+            "Hahow",
+            "Steam",
+            "Nintendo",
+            "PlayStation",
+            "華航",
+            "長榮航空",
+            "星宇航空",
+            "台灣虎航",
+            "國泰航空",
+            "雄獅旅遊",
+            "可樂旅遊",
+            "東南旅遊",
+            "易遊網",
+            "KKday",
+            "Klook",
+            "Agoda",
+            "Booking.com",
+            "Airbnb",
+            "Trip.com",
+            "拓元",
+            "KKTIX",
+            "年代售票",
+            "寬宏售票",
+            "OPENTIX",
+            "FunNow"
+          ]
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-06-30",
+          "rates": [
+            0.3
+          ],
+          "plan": "",
+          "method": "直接刷卡",
+          "note": "一般消費",
+          "shops": [
+            "寶雅",
+            "杏一",
+            "大樹藥局",
+            "丁丁藥局",
+            "佑全",
+            "唐吉訶德",
+            "台鐵",
+            "LINEGO",
+            "Bolt",
+            "全國加油",
+            "萬家福",
+            "IKEA",
+            "UNIQLO",
+            "GU",
+            "NET",
+            "ZARA",
+            "特力屋",
+            "HOLA",
+            "宜得利",
+            "夢時代",
+            "三創生活",
+            "中友百貨",
+            "WorldGym",
+            "健身工廠",
+            "AnytimeFitness",
+            "超核心",
+            "一般消費"
+          ]
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-06-30",
+          "rates": [
+            2,
+            3,
+            3.3
+          ],
+          "plan": "趣旅行",
+          "method": "直接刷卡",
+          "note": "依等級及指定品項，餐飲限銀行認列。",
+          "shops": [
+            "高鐵",
+            "台灣大車隊",
+            "Uber",
+            "Yoxi"
+          ]
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-06-30",
+          "rates": [
+            2,
+            3,
+            3.3
+          ],
+          "plan": "玩數位",
+          "method": "官網直刷",
+          "note": "依等級及指定品項，餐飲限銀行認列。",
+          "shops": [
+            "蝦皮",
+            "momo",
+            "PChome",
+            "酷澎",
+            "Netflix",
+            "Disney+",
+            "ChatGPT",
+            "Canva",
+            "Claude",
+            "Spotify",
+            "YouTubePremium",
+            "AppStore",
+            "GooglePlay",
+            "Cursor",
+            "Notion",
+            "Perplexity"
+          ]
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-06-30",
+          "rates": [
+            0.3
+          ],
+          "plan": "",
+          "method": "官網直刷",
+          "note": "一般消費",
+          "shops": [
+            "淘寶",
+            "博客來",
+            "Amazon",
+            "iHerb",
+            "SHEIN",
+            "Hahow",
+            "Steam",
+            "Nintendo",
+            "PlayStation",
+            "Booking.com",
+            "Airbnb",
+            "拓元",
+            "KKTIX",
+            "年代售票",
+            "寬宏售票",
+            "OPENTIX",
+            "FunNow"
+          ]
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-06-30",
+          "rates": [
+            2,
+            3,
+            3.3
+          ],
+          "plan": "趣旅行",
+          "method": "官網直刷",
+          "note": "依等級及指定品項，餐飲限銀行認列。",
+          "shops": [
+            "華航",
+            "長榮航空",
+            "星宇航空",
+            "台灣虎航",
+            "國泰航空",
+            "雄獅旅遊",
+            "可樂旅遊",
+            "東南旅遊",
+            "易遊網",
+            "KKday",
+            "Klook",
+            "Agoda",
+            "Trip.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daway",
+      "name": "永豐 DAWAY",
+      "levels": [
+        "未綁定",
+        "已綁定，非 GO",
+        "GO 舊戶",
+        "GO 2026 下半年新戶"
+      ],
+      "plans": [],
+      "sources": [
+        "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/DAWAY.html"
+      ],
+      "offers": [
+        {
+          "from": "2026-12-23",
+          "to": "2026-12-31",
+          "rates": [
+            0,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "plan": "",
+          "method": "直接刷卡",
+          "note": "須先綁 LINE Pay",
+          "shops": [
+            "餐飲",
+            "星巴克",
+            "路易莎",
+            "麥當勞",
+            "肯德基",
+            "摩斯漢堡",
+            "壽司郎",
+            "藏壽司",
+            "王品",
+            "鼎泰豐",
+            "八方雲集",
+            "迷客夏",
+            "可不可",
+            "一沐日",
+            "50嵐",
+            "海底撈",
+            "萬客什鍋",
+            "屋馬燒肉",
+            "茶六燒肉堂",
+            "雞湯大叔",
+            "貳樓",
+            "得正",
+            "五桐號",
+            "龜記",
+            "康是美",
+            "屈臣氏",
+            "寶雅",
+            "杏一",
+            "大樹藥局",
+            "丁丁藥局",
+            "佑全",
+            "唐吉訶德",
+            "台鐵",
+            "LINEGO",
+            "Bolt",
+            "全國加油",
+            "中油直營",
+            "LOPIA",
+            "萬家福",
+            "EVOASIS",
+            "EVALUE",
+            "高鐵",
+            "台灣大車隊",
+            "Uber",
+            "Yoxi",
+            "新光三越",
+            "遠東百貨",
+            "遠東SOGO",
+            "微風廣場",
+            "台北101",
+            "京站",
+            "誠品生活",
+            "漢神巨蛋",
+            "華泰名品城",
+            "IKEA",
+            "UNIQLO",
+            "GU",
+            "NET",
+            "ZARA",
+            "特力屋",
+            "HOLA",
+            "宜得利",
+            "夢時代",
+            "三創生活",
+            "中友百貨",
+            "WorldGym",
+            "健身工廠",
+            "AnytimeFitness",
+            "超核心",
+            "一般消費"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2026-12-31",
+          "rates": [
+            0,
+            0.5,
+            2,
+            8
+          ],
+          "plan": "",
+          "method": "LINE Pay",
+          "note": "GO +1.5% 每期上限 300 點，2026 下半年合格新戶另加 6% 限 500 點。",
+          "shops": [
+            "餐飲",
+            "星巴克",
+            "路易莎",
+            "麥當勞",
+            "肯德基",
+            "摩斯漢堡",
+            "壽司郎",
+            "藏壽司",
+            "王品",
+            "鼎泰豐",
+            "八方雲集",
+            "迷客夏",
+            "可不可",
+            "一沐日",
+            "50嵐",
+            "海底撈",
+            "萬客什鍋",
+            "屋馬燒肉",
+            "茶六燒肉堂",
+            "雞湯大叔",
+            "貳樓",
+            "得正",
+            "五桐號",
+            "龜記",
+            "UberEats",
+            "foodpanda",
+            "康是美",
+            "屈臣氏",
+            "寶雅",
+            "杏一",
+            "大樹藥局",
+            "丁丁藥局",
+            "佑全",
+            "唐吉訶德",
+            "台鐵",
+            "LINEGO",
+            "Bolt",
+            "全國加油",
+            "中油直營",
+            "LOPIA",
+            "萬家福",
+            "EVOASIS",
+            "EVALUE",
+            "高鐵",
+            "台灣大車隊",
+            "Uber",
+            "Yoxi",
+            "新光三越",
+            "遠東百貨",
+            "遠東SOGO",
+            "微風廣場",
+            "台北101",
+            "京站",
+            "誠品生活",
+            "漢神巨蛋",
+            "華泰名品城",
+            "IKEA",
+            "UNIQLO",
+            "GU",
+            "NET",
+            "ZARA",
+            "特力屋",
+            "HOLA",
+            "宜得利",
+            "夢時代",
+            "三創生活",
+            "中友百貨",
+            "蝦皮",
+            "momo",
+            "PChome",
+            "酷澎",
+            "淘寶",
+            "Netflix",
+            "Disney+",
+            "ChatGPT",
+            "Canva",
+            "Claude",
+            "Spotify",
+            "YouTubePremium",
+            "AppStore",
+            "GooglePlay",
+            "Cursor",
+            "博客來",
+            "Amazon",
+            "iHerb",
+            "SHEIN",
+            "Notion",
+            "Perplexity",
+            "Hahow",
+            "Steam",
+            "Nintendo",
+            "PlayStation",
+            "華航",
+            "長榮航空",
+            "星宇航空",
+            "台灣虎航",
+            "國泰航空",
+            "雄獅旅遊",
+            "可樂旅遊",
+            "東南旅遊",
+            "易遊網",
+            "KKday",
+            "Klook",
+            "Agoda",
+            "Booking.com",
+            "Airbnb",
+            "Trip.com",
+            "拓元",
+            "KKTIX",
+            "年代售票",
+            "寬宏售票",
+            "OPENTIX",
+            "FunNow",
+            "WorldGym",
+            "健身工廠",
+            "AnytimeFitness",
+            "超核心",
+            "一般消費"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2026-12-31",
+          "rates": [
+            0,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "plan": "",
+          "method": "官網直刷",
+          "note": "須先綁 LINE Pay",
+          "shops": [
+            "UberEats",
+            "foodpanda",
+            "蝦皮",
+            "momo",
+            "PChome",
+            "酷澎",
+            "淘寶",
+            "Netflix",
+            "Disney+",
+            "ChatGPT",
+            "Canva",
+            "Claude",
+            "Spotify",
+            "YouTubePremium",
+            "AppStore",
+            "GooglePlay",
+            "Cursor",
+            "博客來",
+            "Amazon",
+            "iHerb",
+            "SHEIN",
+            "Notion",
+            "Perplexity",
+            "Hahow",
+            "Steam",
+            "Nintendo",
+            "PlayStation",
+            "華航",
+            "長榮航空",
+            "星宇航空",
+            "台灣虎航",
+            "國泰航空",
+            "雄獅旅遊",
+            "可樂旅遊",
+            "東南旅遊",
+            "易遊網",
+            "KKday",
+            "Klook",
+            "Agoda",
+            "Booking.com",
+            "Airbnb",
+            "Trip.com",
+            "拓元",
+            "KKTIX",
+            "年代售票",
+            "寬宏售票",
+            "OPENTIX",
+            "FunNow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsbc",
+      "name": "滙豐現金回饋御璽卡",
+      "levels": [
+        "一般卡友"
+      ],
+      "plans": [],
+      "sources": [
+        "https://www.hsbc.com.tw/credit-cards/products/cashback-signature/"
+      ],
+      "offers": [
+        {
+          "from": "2026-12-23",
+          "to": "2027-03-31",
+          "rates": [
+            1.22
+          ],
+          "plan": "",
+          "method": "直接刷卡",
+          "note": "國內合格一般消費，依銀行排除項目。",
+          "shops": [
+            "餐飲",
+            "星巴克",
+            "路易莎",
+            "麥當勞",
+            "肯德基",
+            "摩斯漢堡",
+            "壽司郎",
+            "藏壽司",
+            "王品",
+            "鼎泰豐",
+            "八方雲集",
+            "迷客夏",
+            "可不可",
+            "一沐日",
+            "50嵐",
+            "海底撈",
+            "萬客什鍋",
+            "屋馬燒肉",
+            "茶六燒肉堂",
+            "雞湯大叔",
+            "貳樓",
+            "得正",
+            "五桐號",
+            "龜記",
+            "康是美",
+            "屈臣氏",
+            "寶雅",
+            "杏一",
+            "大樹藥局",
+            "丁丁藥局",
+            "佑全",
+            "唐吉訶德",
+            "台鐵",
+            "LINEGO",
+            "Bolt",
+            "全國加油",
+            "中油直營",
+            "LOPIA",
+            "萬家福",
+            "EVOASIS",
+            "EVALUE",
+            "高鐵",
+            "台灣大車隊",
+            "Uber",
+            "Yoxi",
+            "新光三越",
+            "遠東百貨",
+            "遠東SOGO",
+            "微風廣場",
+            "台北101",
+            "京站",
+            "誠品生活",
+            "漢神巨蛋",
+            "華泰名品城",
+            "IKEA",
+            "UNIQLO",
+            "GU",
+            "NET",
+            "ZARA",
+            "特力屋",
+            "HOLA",
+            "宜得利",
+            "夢時代",
+            "三創生活",
+            "中友百貨",
+            "WorldGym",
+            "健身工廠",
+            "AnytimeFitness",
+            "超核心",
+            "一般消費"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2027-03-31",
+          "rates": [
+            1.22
+          ],
+          "plan": "",
+          "method": "官網直刷",
+          "note": "國內合格一般消費，依銀行排除項目。",
+          "shops": [
+            "UberEats",
+            "foodpanda",
+            "蝦皮",
+            "momo",
+            "PChome",
+            "酷澎",
+            "淘寶",
+            "Netflix",
+            "Disney+",
+            "ChatGPT",
+            "Canva",
+            "Claude",
+            "Spotify",
+            "YouTubePremium",
+            "AppStore",
+            "GooglePlay",
+            "Cursor",
+            "博客來",
+            "Amazon",
+            "iHerb",
+            "SHEIN",
+            "Notion",
+            "Perplexity",
+            "Hahow",
+            "Steam",
+            "Nintendo",
+            "PlayStation",
+            "華航",
+            "長榮航空",
+            "星宇航空",
+            "台灣虎航",
+            "國泰航空",
+            "雄獅旅遊",
+            "可樂旅遊",
+            "東南旅遊",
+            "易遊網",
+            "KKday",
+            "Klook",
+            "Agoda",
+            "Booking.com",
+            "Airbnb",
+            "Trip.com",
+            "拓元",
+            "KKTIX",
+            "年代售票",
+            "寬宏售票",
+            "OPENTIX",
+            "FunNow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "richart",
+      "name": "台新 Richart",
+      "levels": [
+        "Level 1",
+        "Level 2"
+      ],
+      "plans": [
+        "好饗刷",
+        "天天刷",
+        "大筆刷",
+        "數趣刷",
+        "玩旅刷",
+        "Pay著刷",
+        "Chill刷",
+        "假日刷"
+      ],
+      "sources": [
+        "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg047/card001/",
+        "https://mkp.taishinbank.com.tw/TsCms/marketing/expose/WM_20260701105419446/index.html"
+      ],
+      "offers": [
+        {
+          "from": "2026-12-23",
+          "to": "2027-12-31",
+          "rates": [
+            1.3,
+            3.3
+          ],
+          "plan": "天天刷",
+          "method": "台新Pay",
+          "note": "指定通路，須符合當期等級。",
+          "shops": [
+            "7-ELEVEN",
+            "全家"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2027-12-31",
+          "rates": [
+            1.3,
+            3.8
+          ],
+          "plan": "Pay著刷",
+          "method": "台新Pay",
+          "note": "限支援門市",
+          "shops": [
+            "7-ELEVEN",
+            "全家",
+            "麥當勞",
+            "康是美",
+            "大樹藥局",
+            "新光三越",
+            "IKEA",
+            "NET"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2027-12-31",
+          "rates": [
+            1.3,
+            3.3
+          ],
+          "plan": "好饗刷",
+          "method": "直接刷卡",
+          "note": "指定通路，須符合當期等級。",
+          "shops": [
+            "餐飲",
+            "星巴克",
+            "路易莎",
+            "麥當勞",
+            "肯德基",
+            "摩斯漢堡",
+            "壽司郎",
+            "藏壽司",
+            "王品",
+            "鼎泰豐",
+            "八方雲集",
+            "迷客夏",
+            "可不可",
+            "一沐日",
+            "50嵐",
+            "海底撈",
+            "萬客什鍋",
+            "屋馬燒肉",
+            "茶六燒肉堂",
+            "雞湯大叔",
+            "貳樓",
+            "得正",
+            "五桐號",
+            "龜記"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2027-12-31",
+          "rates": [
+            1.3,
+            2.3
+          ],
+          "plan": "Pay著刷",
+          "method": "LINE Pay",
+          "note": "限一般消費",
+          "shops": [
+            "餐飲",
+            "星巴克",
+            "路易莎",
+            "麥當勞",
+            "肯德基",
+            "摩斯漢堡",
+            "壽司郎",
+            "藏壽司",
+            "王品",
+            "鼎泰豐",
+            "八方雲集",
+            "迷客夏",
+            "可不可",
+            "一沐日",
+            "50嵐",
+            "海底撈",
+            "萬客什鍋",
+            "屋馬燒肉",
+            "茶六燒肉堂",
+            "雞湯大叔",
+            "貳樓",
+            "得正",
+            "五桐號",
+            "龜記",
+            "UberEats",
+            "foodpanda",
+            "康是美",
+            "屈臣氏",
+            "寶雅",
+            "杏一",
+            "大樹藥局",
+            "丁丁藥局",
+            "佑全",
+            "唐吉訶德",
+            "台鐵",
+            "LINEGO",
+            "Bolt",
+            "全國加油",
+            "中油直營",
+            "LOPIA",
+            "萬家福",
+            "EVOASIS",
+            "EVALUE",
+            "高鐵",
+            "台灣大車隊",
+            "Uber",
+            "Yoxi",
+            "新光三越",
+            "遠東百貨",
+            "遠東SOGO",
+            "微風廣場",
+            "台北101",
+            "京站",
+            "誠品生活",
+            "漢神巨蛋",
+            "華泰名品城",
+            "IKEA",
+            "UNIQLO",
+            "GU",
+            "NET",
+            "ZARA",
+            "特力屋",
+            "HOLA",
+            "宜得利",
+            "夢時代",
+            "三創生活",
+            "中友百貨",
+            "蝦皮",
+            "momo",
+            "PChome",
+            "酷澎",
+            "淘寶",
+            "Netflix",
+            "Disney+",
+            "ChatGPT",
+            "Canva",
+            "Claude",
+            "Spotify",
+            "YouTubePremium",
+            "AppStore",
+            "GooglePlay",
+            "Cursor",
+            "博客來",
+            "Amazon",
+            "iHerb",
+            "SHEIN",
+            "Notion",
+            "Perplexity",
+            "Hahow",
+            "Steam",
+            "Nintendo",
+            "PlayStation",
+            "華航",
+            "長榮航空",
+            "星宇航空",
+            "台灣虎航",
+            "國泰航空",
+            "雄獅旅遊",
+            "可樂旅遊",
+            "東南旅遊",
+            "易遊網",
+            "KKday",
+            "Klook",
+            "Agoda",
+            "Booking.com",
+            "Airbnb",
+            "Trip.com",
+            "拓元",
+            "KKTIX",
+            "年代售票",
+            "寬宏售票",
+            "OPENTIX",
+            "FunNow",
+            "WorldGym",
+            "健身工廠",
+            "AnytimeFitness",
+            "超核心",
+            "一般消費"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2026-12-31",
+          "rates": [
+            1.3,
+            10
+          ],
+          "plan": "Chill刷",
+          "method": "獨立店直刷或 LINE Pay",
+          "note": "不含百貨櫃位，限符合指定品牌條件。",
+          "shops": [
+            "50嵐",
+            "海底撈",
+            "萬客什鍋",
+            "屋馬燒肉",
+            "茶六燒肉堂",
+            "雞湯大叔",
+            "貳樓",
+            "得正",
+            "五桐號",
+            "龜記"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2027-12-31",
+          "rates": [
+            1.3,
+            3.3
+          ],
+          "plan": "好饗刷",
+          "method": "官網直刷",
+          "note": "指定通路，須符合當期等級。",
+          "shops": [
+            "UberEats",
+            "foodpanda",
+            "拓元",
+            "KKTIX",
+            "年代售票",
+            "寬宏售票",
+            "OPENTIX",
+            "FunNow"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2026-12-31",
+          "rates": [
+            1.3,
+            3.3
+          ],
+          "plan": "Chill刷",
+          "method": "官網直刷",
+          "note": "不含百貨櫃位，限符合指定品牌條件。",
+          "shops": [
+            "UberEats",
+            "蝦皮",
+            "酷澎",
+            "淘寶"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2027-12-31",
+          "rates": [
+            1.3,
+            3.3
+          ],
+          "plan": "天天刷",
+          "method": "直接刷卡",
+          "note": "指定通路，須符合當期等級。",
+          "shops": [
+            "康是美",
+            "屈臣氏",
+            "寶雅",
+            "杏一",
+            "大樹藥局",
+            "丁丁藥局",
+            "佑全",
+            "唐吉訶德",
+            "台鐵",
+            "LINEGO",
+            "Bolt",
+            "全國加油",
+            "中油直營",
+            "LOPIA",
+            "萬家福",
+            "EVOASIS",
+            "EVALUE",
+            "高鐵",
+            "台灣大車隊",
+            "Uber",
+            "Yoxi"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2027-12-31",
+          "rates": [
+            1.3,
+            3.3
+          ],
+          "plan": "大筆刷",
+          "method": "直接刷卡",
+          "note": "指定通路，須符合當期等級。",
+          "shops": [
+            "新光三越",
+            "遠東百貨",
+            "遠東SOGO",
+            "微風廣場",
+            "台北101",
+            "京站",
+            "誠品生活",
+            "漢神巨蛋",
+            "華泰名品城",
+            "IKEA",
+            "UNIQLO",
+            "GU",
+            "NET",
+            "ZARA",
+            "特力屋",
+            "HOLA",
+            "宜得利",
+            "夢時代",
+            "三創生活",
+            "中友百貨"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2027-12-31",
+          "rates": [
+            1.3,
+            3.3
+          ],
+          "plan": "數趣刷",
+          "method": "官網直刷",
+          "note": "指定通路，須符合當期等級。",
+          "shops": [
+            "蝦皮",
+            "momo",
+            "PChome",
+            "酷澎",
+            "淘寶",
+            "Netflix",
+            "Disney+",
+            "ChatGPT",
+            "Canva",
+            "Claude",
+            "博客來",
+            "Amazon",
+            "iHerb",
+            "SHEIN",
+            "Notion",
+            "Perplexity",
+            "Hahow",
+            "Steam",
+            "Nintendo",
+            "PlayStation"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2026-12-31",
+          "rates": [
+            1.3,
+            5
+          ],
+          "plan": "Chill刷",
+          "method": "官網直刷",
+          "note": "不含百貨櫃位，限符合指定品牌條件。",
+          "shops": [
+            "Netflix",
+            "Disney+"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2027-12-31",
+          "rates": [
+            1.3,
+            3.3
+          ],
+          "plan": "玩旅刷",
+          "method": "官網直刷",
+          "note": "指定通路，須符合當期等級。",
+          "shops": [
+            "華航",
+            "長榮航空",
+            "星宇航空",
+            "台灣虎航",
+            "國泰航空",
+            "雄獅旅遊",
+            "可樂旅遊",
+            "東南旅遊",
+            "易遊網",
+            "KKday",
+            "Klook",
+            "Agoda",
+            "Booking.com",
+            "Airbnb",
+            "Trip.com"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2026-12-31",
+          "rates": [
+            1.3,
+            5
+          ],
+          "plan": "Chill刷",
+          "method": "獨立店直刷或 LINE Pay",
+          "note": "不含百貨櫃位，限符合指定品牌條件。",
+          "shops": [
+            "WorldGym",
+            "健身工廠",
+            "AnytimeFitness",
+            "超核心"
+          ]
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-03-31",
+          "rates": [
+            1.3,
+            10
+          ],
+          "plan": "Chill刷",
+          "method": "獨立店直刷或 LINE Pay",
+          "note": "不含百貨櫃位，限符合指定品牌條件。",
+          "shops": [
+            "路易莎",
+            "壽司郎",
+            "藏壽司",
+            "可不可",
+            "一沐日",
+            "50嵐",
+            "海底撈",
+            "萬客什鍋",
+            "屋馬燒肉",
+            "茶六燒肉堂",
+            "雞湯大叔",
+            "貳樓",
+            "得正",
+            "五桐號",
+            "龜記"
+          ]
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-03-31",
+          "rates": [
+            1.3,
+            3.3
+          ],
+          "plan": "Chill刷",
+          "method": "官網直刷",
+          "note": "不含百貨櫃位，限符合指定品牌條件。",
+          "shops": [
+            "UberEats",
+            "蝦皮",
+            "酷澎"
+          ]
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-03-31",
+          "rates": [
+            1.3,
+            5
+          ],
+          "plan": "Chill刷",
+          "method": "官網直刷",
+          "note": "不含百貨櫃位，限符合指定品牌條件。",
+          "shops": [
+            "Netflix",
+            "Disney+"
+          ]
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-03-31",
+          "rates": [
+            1.3,
+            5
+          ],
+          "plan": "Chill刷",
+          "method": "獨立店直刷或 LINE Pay",
+          "note": "不含百貨櫃位，限符合指定品牌條件。",
+          "shops": [
+            "WorldGym",
+            "健身工廠",
+            "AnytimeFitness",
+            "超核心"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "name": "永豐 SPORT",
+      "levels": [
+        "無加碼",
+        "僅電子帳單",
+        "電子帳單＋運動達標"
+      ],
+      "plans": [],
+      "sources": [
+        "https://bank.sinopac.com/sinopacBT/webevents/2008_SportCard2/index.html",
+        "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/sportcard.html"
+      ],
+      "offers": [
+        {
+          "from": "2026-12-23",
+          "to": "2026-12-31",
+          "rates": [
+            0.3,
+            1,
+            5
+          ],
+          "plan": "",
+          "method": "Apple Pay",
+          "note": "最高需電子帳單、運動及自扣達標。運動與指定加碼月限各 50、300 點。",
+          "shops": [
+            "餐飲",
+            "星巴克",
+            "路易莎",
+            "麥當勞",
+            "肯德基",
+            "摩斯漢堡",
+            "壽司郎",
+            "藏壽司",
+            "王品",
+            "鼎泰豐",
+            "八方雲集",
+            "迷客夏",
+            "可不可",
+            "一沐日",
+            "50嵐",
+            "海底撈",
+            "萬客什鍋",
+            "屋馬燒肉",
+            "茶六燒肉堂",
+            "雞湯大叔",
+            "貳樓",
+            "得正",
+            "五桐號",
+            "龜記",
+            "康是美",
+            "屈臣氏",
+            "寶雅",
+            "杏一",
+            "大樹藥局",
+            "丁丁藥局",
+            "佑全",
+            "唐吉訶德",
+            "台鐵",
+            "LINEGO",
+            "Bolt",
+            "全國加油",
+            "中油直營",
+            "LOPIA",
+            "萬家福",
+            "EVOASIS",
+            "EVALUE",
+            "高鐵",
+            "台灣大車隊",
+            "Uber",
+            "Yoxi",
+            "新光三越",
+            "遠東百貨",
+            "遠東SOGO",
+            "微風廣場",
+            "台北101",
+            "京站",
+            "誠品生活",
+            "漢神巨蛋",
+            "華泰名品城",
+            "IKEA",
+            "UNIQLO",
+            "GU",
+            "NET",
+            "ZARA",
+            "特力屋",
+            "HOLA",
+            "宜得利",
+            "夢時代",
+            "三創生活",
+            "中友百貨",
+            "WorldGym",
+            "健身工廠",
+            "AnytimeFitness",
+            "超核心",
+            "一般消費"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2026-12-31",
+          "rates": [
+            0.3,
+            1,
+            2
+          ],
+          "plan": "",
+          "method": "官網直刷",
+          "note": "最高需電子帳單、運動及自扣達標。運動與指定加碼月限各 50、300 點。",
+          "shops": [
+            "UberEats",
+            "foodpanda",
+            "蝦皮",
+            "momo",
+            "PChome",
+            "酷澎",
+            "淘寶",
+            "Netflix",
+            "Disney+",
+            "ChatGPT",
+            "Canva",
+            "Claude",
+            "Spotify",
+            "YouTubePremium",
+            "AppStore",
+            "GooglePlay",
+            "Cursor",
+            "博客來",
+            "Amazon",
+            "iHerb",
+            "SHEIN",
+            "Notion",
+            "Perplexity",
+            "Hahow",
+            "Steam",
+            "Nintendo",
+            "PlayStation",
+            "華航",
+            "長榮航空",
+            "星宇航空",
+            "台灣虎航",
+            "國泰航空",
+            "雄獅旅遊",
+            "可樂旅遊",
+            "東南旅遊",
+            "易遊網",
+            "KKday",
+            "Klook",
+            "Agoda",
+            "Booking.com",
+            "Airbnb",
+            "Trip.com",
+            "拓元",
+            "KKTIX",
+            "年代售票",
+            "寬宏售票",
+            "OPENTIX",
+            "FunNow"
+          ]
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-06-30",
+          "rates": [
+            0.3,
+            1,
+            5
+          ],
+          "plan": "",
+          "method": "Apple Pay",
+          "note": "最高需電子帳單、運動及自扣達標。加碼額度請查銀行。",
+          "shops": [
+            "餐飲",
+            "星巴克",
+            "路易莎",
+            "麥當勞",
+            "肯德基",
+            "摩斯漢堡",
+            "壽司郎",
+            "藏壽司",
+            "王品",
+            "鼎泰豐",
+            "八方雲集",
+            "迷客夏",
+            "可不可",
+            "一沐日",
+            "50嵐",
+            "海底撈",
+            "萬客什鍋",
+            "屋馬燒肉",
+            "茶六燒肉堂",
+            "雞湯大叔",
+            "貳樓",
+            "得正",
+            "五桐號",
+            "龜記",
+            "佑全",
+            "唐吉訶德",
+            "台鐵",
+            "LINEGO",
+            "Bolt",
+            "全國加油",
+            "中油直營",
+            "LOPIA",
+            "萬家福",
+            "EVOASIS",
+            "EVALUE",
+            "高鐵",
+            "台灣大車隊",
+            "Uber",
+            "Yoxi",
+            "新光三越",
+            "遠東百貨",
+            "遠東SOGO",
+            "微風廣場",
+            "台北101",
+            "京站",
+            "誠品生活",
+            "漢神巨蛋",
+            "華泰名品城",
+            "IKEA",
+            "UNIQLO",
+            "GU",
+            "NET",
+            "ZARA",
+            "特力屋",
+            "HOLA",
+            "宜得利",
+            "夢時代",
+            "三創生活",
+            "中友百貨",
+            "一般消費"
+          ]
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-06-30",
+          "rates": [
+            0.3,
+            1,
+            2
+          ],
+          "plan": "",
+          "method": "官網直刷",
+          "note": "最高需電子帳單、運動及自扣達標。加碼額度請查銀行。",
+          "shops": [
+            "UberEats",
+            "foodpanda",
+            "蝦皮",
+            "momo",
+            "PChome",
+            "酷澎",
+            "淘寶",
+            "Netflix",
+            "Disney+",
+            "ChatGPT",
+            "Canva",
+            "Claude",
+            "Spotify",
+            "YouTubePremium",
+            "Cursor",
+            "博客來",
+            "Amazon",
+            "iHerb",
+            "SHEIN",
+            "Notion",
+            "Perplexity",
+            "Hahow",
+            "華航",
+            "長榮航空",
+            "星宇航空",
+            "台灣虎航",
+            "國泰航空",
+            "雄獅旅遊",
+            "可樂旅遊",
+            "東南旅遊",
+            "易遊網",
+            "KKday",
+            "Klook",
+            "Agoda",
+            "Booking.com",
+            "Airbnb",
+            "Trip.com",
+            "拓元",
+            "KKTIX",
+            "年代售票",
+            "寬宏售票",
+            "OPENTIX",
+            "FunNow"
+          ]
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-06-30",
+          "rates": [
+            0.3,
+            1,
+            5
+          ],
+          "plan": "",
+          "method": "直接刷卡",
+          "note": "最高需電子帳單、運動及自扣達標。加碼額度請查銀行。",
+          "shops": [
+            "康是美",
+            "屈臣氏",
+            "寶雅",
+            "杏一",
+            "大樹藥局",
+            "丁丁藥局",
+            "WorldGym",
+            "健身工廠",
+            "AnytimeFitness",
+            "超核心"
+          ]
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-06-30",
+          "rates": [
+            0.3,
+            1,
+            5
+          ],
+          "plan": "",
+          "method": "官網直刷",
+          "note": "最高需電子帳單、運動及自扣達標。加碼額度請查銀行。",
+          "shops": [
+            "AppStore",
+            "GooglePlay",
+            "Steam",
+            "Nintendo",
+            "PlayStation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ubear",
+      "name": "玉山 U Bear",
+      "levels": [
+        "僅電子帳單",
+        "僅玉山自扣",
+        "兩者皆有",
+        "兩者皆無"
+      ],
+      "plans": [],
+      "sources": [
+        "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/u-bear?tabid=tab04"
+      ],
+      "offers": [
+        {
+          "from": "2026-12-23",
+          "to": "2027-02-28",
+          "rates": [
+            2.5,
+            0.5,
+            3,
+            0
+          ],
+          "plan": "",
+          "method": "LINE Pay",
+          "note": "限認列網路消費，電子帳單加碼 2% 每期上限 150 元，自扣須成功。排除小額支付。",
+          "shops": [
+            "餐飲",
+            "星巴克",
+            "路易莎",
+            "麥當勞",
+            "肯德基",
+            "摩斯漢堡",
+            "壽司郎",
+            "藏壽司",
+            "王品",
+            "鼎泰豐",
+            "八方雲集",
+            "迷客夏",
+            "可不可",
+            "一沐日",
+            "50嵐",
+            "海底撈",
+            "萬客什鍋",
+            "屋馬燒肉",
+            "茶六燒肉堂",
+            "雞湯大叔",
+            "貳樓",
+            "得正",
+            "五桐號",
+            "龜記",
+            "康是美",
+            "屈臣氏",
+            "寶雅",
+            "杏一",
+            "大樹藥局",
+            "丁丁藥局",
+            "佑全",
+            "唐吉訶德",
+            "台鐵",
+            "LINEGO",
+            "Bolt",
+            "全國加油",
+            "中油直營",
+            "LOPIA",
+            "萬家福",
+            "EVOASIS",
+            "EVALUE",
+            "高鐵",
+            "台灣大車隊",
+            "Uber",
+            "Yoxi",
+            "新光三越",
+            "遠東百貨",
+            "遠東SOGO",
+            "微風廣場",
+            "台北101",
+            "京站",
+            "誠品生活",
+            "漢神巨蛋",
+            "華泰名品城",
+            "IKEA",
+            "UNIQLO",
+            "GU",
+            "NET",
+            "ZARA",
+            "特力屋",
+            "HOLA",
+            "宜得利",
+            "夢時代",
+            "三創生活",
+            "中友百貨",
+            "WorldGym",
+            "健身工廠",
+            "AnytimeFitness",
+            "超核心",
+            "一般消費"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2027-02-28",
+          "rates": [
+            2.5,
+            0.5,
+            3,
+            0
+          ],
+          "plan": "",
+          "method": "網路直刷",
+          "note": "限認列網路消費，電子帳單加碼 2% 每期上限 150 元，自扣須成功。排除小額支付。",
+          "shops": [
+            "UberEats",
+            "foodpanda",
+            "蝦皮",
+            "momo",
+            "PChome",
+            "酷澎",
+            "淘寶",
+            "Disney+",
+            "Canva",
+            "Claude",
+            "Spotify",
+            "YouTubePremium",
+            "AppStore",
+            "GooglePlay",
+            "Cursor",
+            "博客來",
+            "Amazon",
+            "iHerb",
+            "SHEIN",
+            "Notion",
+            "Perplexity",
+            "Hahow",
+            "華航",
+            "長榮航空",
+            "星宇航空",
+            "台灣虎航",
+            "國泰航空",
+            "雄獅旅遊",
+            "可樂旅遊",
+            "東南旅遊",
+            "易遊網",
+            "KKday",
+            "Klook",
+            "Agoda",
+            "Booking.com",
+            "Airbnb",
+            "Trip.com",
+            "拓元",
+            "KKTIX",
+            "年代售票",
+            "寬宏售票",
+            "OPENTIX",
+            "FunNow"
+          ]
+        },
+        {
+          "from": "2026-12-23",
+          "to": "2027-02-28",
+          "rates": [
+            10
+          ],
+          "plan": "",
+          "method": "原平台訂閱直刷",
+          "note": "帳單須辨識平台，每期合計上限 100 元，不含代扣。",
+          "shops": [
+            "Netflix",
+            "ChatGPT",
+            "Steam",
+            "Nintendo",
+            "PlayStation"
+          ]
+        }
+      ]
+    }
+  ]
+}
